@@ -1,0 +1,7 @@
+/target
+.idea/
+.vscode/
+*.swp
+# State emitted by the sim at runtime (mock NVS, recent activity, etc.)
+sim-data/
+data/
